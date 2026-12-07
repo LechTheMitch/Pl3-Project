@@ -3,10 +3,25 @@
   "WorkspaceRootPath": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0E37A603-B7D5-D47F-AB39-2DF279BAB63A}|Pl3-Project.fsproj|\\\\mac\\home\\downloads\\pl3-project\\gui.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
+      "AbsoluteMoniker": "D:0:0:{0E37A603-B7D5-D47F-AB39-2DF279BAB63A}|Pl3-Project.fsproj|\\\\mac\\home\\downloads\\pl3-project\\dictsearch.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E37A603-B7D5-D47F-AB39-2DF279BAB63A}|Pl3-Project.fsproj|\\\\mac\\home\\downloads\\pl3-project\\dictupdate.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0E37A603-B7D5-D47F-AB39-2DF279BAB63A}|Pl3-Project.fsproj|\\\\mac\\home\\downloads\\pl3-project\\program.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E37A603-B7D5-D47F-AB39-2DF279BAB63A}|Pl3-Project.fsproj|\\\\mac\\home\\downloads\\pl3-project\\gui.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E37A603-B7D5-D47F-AB39-2DF279BAB63A}|Pl3-Project.fsproj|\\\\mac\\home\\downloads\\pl3-project\\dictadd.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E37A603-B7D5-D47F-AB39-2DF279BAB63A}|Pl3-Project.fsproj|\\\\mac\\home\\downloads\\pl3-project\\dictionary.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E37A603-B7D5-D47F-AB39-2DF279BAB63A}|Pl3-Project.fsproj|\\\\mac\\home\\downloads\\pl3-project\\dictio.fs||{8A5AA6CF-46E3-4520-A70A-7393D15233E9}"
     }
   ],
   "DocumentGroupContainers": [
@@ -16,17 +31,87 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DictAdd.fs",
+              "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\DictAdd.fs",
+              "RelativeDocumentMoniker": "DictAdd.fs",
+              "ToolTip": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\DictAdd.fs",
+              "RelativeToolTip": "DictAdd.fs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T18:39:37.764Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "dictionary.json",
+              "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\dictionary.json",
+              "RelativeDocumentMoniker": "dictionary.json",
+              "ToolTip": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\dictionary.json",
+              "RelativeToolTip": "dictionary.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-04T18:38:38.619Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DictIO.fs",
+              "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\DictIO.fs",
+              "RelativeDocumentMoniker": "DictIO.fs",
+              "ToolTip": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\DictIO.fs",
+              "RelativeToolTip": "DictIO.fs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T18:38:35.259Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "DictSearch.fs",
+              "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\DictSearch.fs",
+              "RelativeDocumentMoniker": "DictSearch.fs",
+              "ToolTip": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\DictSearch.fs",
+              "RelativeToolTip": "DictSearch.fs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T18:38:33.877Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DictUpdate.fs",
+              "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\DictUpdate.fs",
+              "RelativeDocumentMoniker": "DictUpdate.fs",
+              "ToolTip": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\DictUpdate.fs",
+              "RelativeToolTip": "DictUpdate.fs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T18:38:32.185Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Gui.fs",
               "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\Gui.fs",
               "RelativeDocumentMoniker": "Gui.fs",
               "ToolTip": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\Gui.fs",
               "RelativeToolTip": "Gui.fs",
-              "ViewState": "AgIAADgAAAAA+v///z8hwE4AAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAFgAAAAALTMzM/MmwBcAAABRAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2026-12-03T07:07:41.047Z",
               "EditorCaption": "",
@@ -34,7 +119,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.fs",
               "DocumentMoniker": "\\\\Mac\\Home\\Downloads\\Pl3-Project\\Program.fs",
               "RelativeDocumentMoniker": "Program.fs",
