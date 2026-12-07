@@ -17,6 +17,21 @@ let loadFromFile (filePath: string) : Result<Dictionary, string> =
     with ex ->
         Error $"Could not load file: {ex.Message}"
 
-// Stub: to be implemented by Jana
+// Serializes the dictionary to formatted JSON and writes it to the specified file path.
 let saveToFile (filePath: string) (dict: Dictionary) : Result<unit, string> =
-    Error "Not implemented yet (Jana)"
+    try
+        // Reject empty or whitespace-only paths before attempting to write to disk
+        if System.String.IsNullOrWhiteSpace(filePath) then
+            Error "Could not save file: File path cannot be empty."
+        else
+            // Format JSON with indentation so the file is clean and human-readable
+            let options = JsonSerializerOptions(WriteIndented = true)
+            // Convert the F# Map<string, string> into a JSON string
+            let json = JsonSerializer.Serialize<Dictionary>(dict, options)
+            // Write the JSON text to the file (creates the file or overwrites it)
+            File.WriteAllText(filePath, json)
+            // Return Ok () to tell the GUI that saving succeeded
+            Ok ()
+    with ex ->
+        // Catch any I/O or serialization errors without crashing the app
+        Error $"Could not save file: {ex.Message}"
