@@ -2,6 +2,13 @@ module DictSearch
 
 open Types
 
-// Stub: to be implemented by Doha
 let search (query: string) (dict: Dictionary) : (string * string) list =
-    Map.toList dict
+    let q = if isNull query then "" else query.Trim().ToLowerInvariant()
+
+    let isMatch (word: string) =
+        q = "" || word.ToLowerInvariant().Contains(q)
+
+    dict
+    |> Map.toList
+    |> List.filter (fun (word, _) -> isMatch word)
+    |> List.sortBy (fun (word, _) -> word.ToLowerInvariant())
